@@ -71,6 +71,14 @@ Le projet est divisé en 5 chapitres correspondant à la progression du cours, c
     - Fonctions amies (`friend`) et surcharge des flux d'E/S (`std::cout <<`, `std::cin >>`).
     - Commutativité des opérations (`Complexe + double` et `double + Complexe`).
 
+  - 📁 **`CPP5_templates_et_cpp11/`**
+      - Modèles de fonctions et de classes (`template <typename T>`).
+      - Organisation du code générique : séparation `.hpp` / `.tpp`.
+      - Paramètres non-types (`template <typename T, int N>`) et spécialisation de templates.
+      - Nouveautés C++11 : déduction de type `auto`, boucles `for (... : ...)`.
+      - Gestion mémoire moderne (RAII) : pointeurs intelligents (`std::unique_ptr`, `std::shared_ptr`).
+      - Expressions Lambda `[captures](params) { corps }` et déduction de retour `decltype`.
+
 ## 🚀 Commandes de Compilation Standard
 
 ```bash

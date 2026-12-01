@@ -211,3 +211,17 @@ Le code source `.c` est transformé en exécutable en 4 étapes :
 ### 2. Fonctions Amies (`friend`) et Opérateurs Libres
 * **`friend`** : Autorise une fonction non-membre à accéder aux membres privés (`private`) de la classe.
 * **Opérateurs libres** : Indispensables pour les flux d'entrée/sortie (`std::ostream &operator<<(std::ostream &os, const Complexe &c)`) et la commutativité des opérations (`double + Complexe`).
+
+## CPP5 : Modèles (Templates), Généricité et Nouveautés C++11
+
+### 1. Templates de Fonctions et de Classes
+* **Généricité à la compilation** : `template <typename T>` génère le code spécifique pour chaque type utilisé sans coût à l'exécution.
+* **Inclusion `.tpp`** : L'implémentation des méthodes template doit être disponible à la compilation. On place les définitions dans un fichier `.tpp` inclus à la fin du header `.hpp`.
+* **Spécialisation et Paramètres non-types** : Possibilité d'instancier avec des constantes (`template <typename T, int N>`) ou de personnaliser le comportement pour un type spécifique (`template <> class A<int>`).
+
+### 2. Nouveautés C++11 (Modern C++)
+* **`auto` & Range-based `for`** : Déduction automatique du type et syntaxe simplifiée `for (const auto& elem : conteneur)`.
+* **Smart Pointers (RAII)** :
+  * `std::unique_ptr<T>` : Gestionnaire à propriété exclusive (pas de copie, transfert via `std::move`).
+  * `std::shared_ptr<T>` : Gestionnaire à propriété partagée avec compteur de références (`use_count()`).
+* **Expressions Lambda** : Fonctions anonymes `[captures](params) { corps }` très pratiques avec les algorithmes de la STL (`std::for_each`).
